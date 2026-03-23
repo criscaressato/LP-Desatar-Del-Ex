@@ -5,23 +5,23 @@ import { Typography } from './Typography';
 export function Solution() {
   const steps = [
     {
-      title: "Corte de Suprimentos",
-      description: "Aprenda a técnica do 'Contato Zero' sem recaídas emocionais.",
+      title: "Corte de Suministros",
+      description: "Aprende la técnica del 'Contacto Cero' sin recaídas emocionales.",
       icon: <Target className="w-8 h-8" />
     },
     {
-      title: "Reprogramação",
-      description: "Mude a forma como seu cérebro processa as memórias do ex.",
+      title: "Reprogramación",
+      description: "Cambia la forma en que tu cerebro procesa los recuerdos del ex.",
       icon: <Zap className="w-8 h-8" />
     },
     {
-      title: "Blindagem",
-      description: "Crie uma barreira emocional contra manipulações e 'saudades' falsas.",
+      title: "Blindaje",
+      description: "Crea una barrera emocional contra manipulaciones y 'nostalgias' falsas.",
       icon: <ShieldCheck className="w-8 h-8" />
     },
     {
-      title: "Retomada",
-      description: "O plano prático para você voltar a brilhar sozinho(a).",
+      title: "Recuperación",
+      description: "El plan práctico para que vuelvas a brillar solo(a).",
       icon: <RefreshCcw className="w-8 h-8" />
     }
   ];
@@ -32,12 +32,12 @@ export function Solution() {
         <div className="flex flex-col md:flex-row gap-12 items-center mb-20">
           <div className="flex-1">
             <Typography variant="h2" className="mb-6 leading-none">
-              O MÉTODO <br />
-              <span className="text-brand-red text-glow">INFALÍVEL</span>
+              EL MÉTODO <br />
+              <span className="text-brand-red text-glow">INFALIBLE</span>
             </Typography>
             <Typography variant="p" className="text-xl font-medium text-zinc-400">
-              Não é mágica, é psicologia aplicada e estratégia de guerra emocional. 
-              Você vai desatar os nós que te prendem ao passado em 4 fases claras.
+              No es magia, es psicología aplicada y estrategia de guerra emocional. 
+              Vas a desatar los nudos que te atan al pasado en 4 fases claras.
             </Typography>
           </div>
           <div className="flex-1 grid grid-cols-2 gap-4">

@@ -3,10 +3,10 @@ import { Typography } from "./Typography";
 import { Accordion } from "./Accordion";
 
 const faqs = [
-  { q: "O acesso é imediato?", a: "Sim! Assim que o pagamento for aprovado, você recebe os dados de acesso no seu e-mail na mesma hora." },
-  { q: "Por quanto tempo terei acesso?", a: "O acesso é vitalício. Você pode ver e rever o conteúdo quantas vezes precisar, para sempre." },
-  { q: "Funciona para quem terminou há muito tempo?", a: "Sim. O protocolo serve para interromper o ciclo de apego, não importa se o término foi ontem ou há meses." },
-  { q: "E se eu não gostar?", a: "Você tem 7 dias de garantia incondicional. Se não sentir que o método te ajudou, devolvemos 100% do seu dinheiro." }
+  { q: "¿El acceso es inmediato?", a: "¡Sí! En cuanto se apruebe el pago, recibirás los datos de acceso en tu correo electrónico en ese mismo momento." },
+  { q: "¿Por cuánto tiempo tendré acceso?", a: "El acceso es de por vida. Puedes ver y volver a ver el contenido tantas veces como necesites, para siempre." },
+  { q: "¿Funciona para quien terminó hace mucho tiempo?", a: "Sí. El protocolo sirve para interrumpir el ciclo de apego, no importa si la ruptura fue ayer o hace meses." },
+  { q: "¿Y si no me gusta?", a: "Tienes 7 días de garantía incondicional. Si no sientes que el método te ayudó, te devolvemos el 100% de tu dinero." }
 ];
 
 export const FAQ = () => {

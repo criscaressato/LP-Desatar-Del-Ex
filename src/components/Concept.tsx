@@ -7,17 +7,17 @@ export const Concept = () => {
     <Section className="bg-zinc-900/30">
       <div className="max-w-7xl mx-auto text-center space-y-16">
         <div className="max-w-3xl mx-auto space-y-6">
-          <Typography variant="h2">Não é sobre esquecer. <br /> É sobre <span className="text-brand-red">desativar</span>.</Typography>
+          <Typography variant="h2">No se trata de olvidar. <br /> Se trata de <span className="text-brand-red">desactivar</span>.</Typography>
           <Typography variant="p">
-            O Desatar do Ex não é um conselho de amiga. É um protocolo de intervenção cognitiva para os momentos em que você perde o controle.
+            Desatar del Ex no es un consejo de amiga. Es un protocolo de intervención cognitiva para los momentos en que pierdes el control.
           </Typography>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { icon: Brain, t: "Mapeamento", d: "Identifique os gatilhos exatos que te fazem recair." },
-            { icon: Shield, t: "Contenção", d: "Protocolos imediatos para quando o impulso de stalkear bater." },
-            { icon: Zap, t: "Libertação", d: "Retome o controle da sua narrativa e da sua paz." }
+            { icon: Brain, t: "Mapeo", d: "Identifica los disparadores exactos que te hacen recaer." },
+            { icon: Shield, t: "Contención", d: "Protocolos inmediatos para cuando el impulso de stalkear aparezca." },
+            { icon: Zap, t: "Liberación", d: "Recupera el control de tu narrativa y de tu paz." }
           ].map((item, i) => (
             <div key={i} className="p-10 rounded-[40px] bg-zinc-900 border border-white/5 space-y-6">
               <div className="w-16 h-16 rounded-3xl bg-brand-red/10 flex items-center justify-center mx-auto">

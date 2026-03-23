@@ -4,12 +4,12 @@ import { Section } from "./Section";
 import { Typography } from "./Typography";
 
 const modules = [
-  "Protocolo Anti-Recaída (O que fazer no auge do impulso)",
-  "Mapeamento de Gatilhos Invisíveis",
-  "O Guia do Contato Zero Psicológico",
-  "Desconstrução da Imagem Romantizada",
-  "Blindagem Digital (Stalking e Redes Sociais)",
-  "Reconstrução da Identidade Pós-Término"
+  "Protocolo Anti-Recaída (Qué hacer en el punto máximo del impulso)",
+  "Mapeo de Disparadores Invisibles",
+  "La Guía del Contacto Cero Psicológico",
+  "Desconstrucción de la Imagen Romantizada",
+  "Blindaje Digital (Stalking y Redes Sociales)",
+  "Reconstrucción de la Identidad Post-Ruptura"
 ];
 
 export const Unlock = () => {
@@ -24,9 +24,9 @@ export const Unlock = () => {
               <div className="w-12 h-12 rounded-2xl bg-brand-red/20 flex items-center justify-center">
                 <UnlockIcon className="w-6 h-6 text-brand-red" />
               </div>
-              <Typography variant="h2">O que você vai <br /> <span className="text-brand-red">desbloquear</span></Typography>
+              <Typography variant="h2">Lo que vas a <br /> <span className="text-brand-red">desbloquear</span></Typography>
               <Typography variant="p">
-                Um passo a passo prático, sem enrolação, para você aplicar nos momentos em que a saudade aperta e a lucidez desaparece.
+                Un paso a paso práctico, sin rodeos, para que lo apliques en los momentos en que la nostalgia aprieta y la lucidez desaparece.
               </Typography>
             </div>
 

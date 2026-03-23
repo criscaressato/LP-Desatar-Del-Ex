@@ -52,10 +52,10 @@ export const ExitIntentPopup = () => {
 
               <div className="space-y-2">
                 <h3 className="text-2xl font-black uppercase tracking-tighter text-white leading-tight">
-                  Espere! <br /> Não desista de você agora.
+                  ¡Espera! <br /> No te rindas ahora.
                 </h3>
                 <p className="text-zinc-400 text-sm leading-relaxed font-light">
-                  A recaída é um ciclo. Se você sair agora sem um método, as chances de você voltar a stalkear e sofrer hoje à noite são de 90%.
+                  La recaída es un ciclo. Si te vas ahora sin un método, las probabilidades de que vuelvas a stalkear y sufrir esta noche son del 90%.
                 </p>
               </div>
 
@@ -64,7 +64,7 @@ export const ExitIntentPopup = () => {
                   onClick={() => handleReturn()}
                   className="w-full bg-brand-red text-white font-bold py-4 rounded-xl text-xs uppercase tracking-widest flex items-center justify-center group"
                 >
-                  <span>Vou me dar essa chance</span>
+                  <span>Me daré esta oportunidad</span>
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
                 
@@ -72,7 +72,7 @@ export const ExitIntentPopup = () => {
                   onClick={() => handleClose()}
                   className="text-zinc-600 hover:text-zinc-400 text-[10px] font-bold uppercase tracking-widest transition-colors"
                 >
-                  Não, prefiro continuar tentando sozinho
+                  No, prefiero seguir intentándolo solo
                 </button>
               </div>
             </div>

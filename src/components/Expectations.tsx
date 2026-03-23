@@ -4,10 +4,10 @@ import { Section } from "./Section";
 import { Typography } from "./Typography";
 
 const steps = [
-  { icon: Target, t: "Dias 1-3", d: "Interrupção do ciclo de stalking e reconhecimento dos gatilhos primários." },
-  { icon: Shield, t: "Dias 4-7", d: "Implementação da blindagem digital e contenção de impulsos noturnos." },
-  { icon: Heart, t: "Dias 8-11", d: "Desromantização da imagem do ex e retomada da lucidez emocional." },
-  { icon: Calendar, t: "Dias 12-14", d: "Consolidação da nova rotina e blindagem contra futuras recaídas." }
+  { icon: Target, t: "Días 1-3", d: "Interrupción del ciclo de stalking y reconocimiento de los disparadores primarios." },
+  { icon: Shield, t: "Días 4-7", d: "Implementación del blindaje digital y contención de impulsos nocturnos." },
+  { icon: Heart, t: "Días 8-11", d: "Desromantización de la imagen del ex y recuperación de la lucidez emocional." },
+  { icon: Calendar, t: "Días 12-14", d: "Consolidación de la nueva rutina y blindaje contra futuras recaídas." }
 ];
 
 export const Expectations = () => {
@@ -15,7 +15,7 @@ export const Expectations = () => {
     <Section className="bg-zinc-900/20">
       <div className="max-w-7xl mx-auto space-y-16">
         <div className="text-center space-y-4">
-          <Typography variant="h2">O que esperar dos <br /> próximos <span className="text-brand-red">14 dias</span></Typography>
+          <Typography variant="h2">Qué esperar de los <br /> próximos <span className="text-brand-red">14 días</span></Typography>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

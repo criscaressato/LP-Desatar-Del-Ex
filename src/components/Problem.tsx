@@ -6,18 +6,18 @@ import { Typography } from "./Typography";
 const problems = [
   {
     icon: Search,
-    title: "O Vício do Stalking",
-    description: "Você prometeu que não ia olhar, mas em 5 minutos está analisando quem curtiu a foto ou quem ele(a) seguiu agora."
+    title: "La Adicción al Stalking",
+    description: "Prometiste que no ibas a mirar, pero en 5 minutos estás analizando quién le dio like a la foto o a quién siguió ahora."
   },
   {
     icon: MessageSquare,
-    title: "A Recaída do 'Oi'",
-    description: "Um momento de carência, um drink ou uma música e você manda aquela mensagem que vai te fazer se sentir um lixo amanhã."
+    title: "La Recaída del 'Hola'",
+    description: "Un momento de carencia, un trago o una canción y mandas ese mensaje que te hará sentir como basura mañana."
   },
   {
     icon: AlertCircle,
-    title: "O Loop da Saudade",
-    description: "Sua mente só lembra das partes boas, ignorando o motivo real do término e te mantendo presa a um fantasma."
+    title: "El Bucle de la Nostalgia",
+    description: "Tu mente solo recuerda las partes buenas, ignorando el motivo real de la ruptura y manteniéndote atada a un fantasma."
   }
 ];
 
@@ -27,10 +27,10 @@ export const Problem = () => {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
-            <Typography variant="span" className="text-brand-red">O Ciclo da Auto-Sabotagem</Typography>
-            <Typography variant="h2">Por que você <br /> continua voltando?</Typography>
+            <Typography variant="span" className="text-brand-red">El Ciclo del Auto-Sabotaje</Typography>
+            <Typography variant="h2">¿Por qué <br /> sigues volviendo?</Typography>
             <Typography variant="p">
-              O término aconteceu, mas sua mente continua em um campo de batalha. Você sabe que não deve, mas o impulso é mais forte que a sua razão.
+              La ruptura ocurrió, pero tu mente sigue en un campo de batalla. Sabes que no debes, pero el impulso es más fuerte que tu razón.
             </Typography>
           </div>
 

@@ -21,21 +21,21 @@ export const Hero = ({ onCtaClick }: HeroProps) => {
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-[10px] font-bold uppercase tracking-[0.2em] mb-8">
             <Zap className="w-3 h-3" />
-            Protocolo de 14 Dias
+            Protocolo de 14 Días
           </div>
           
           <Typography variant="h1" className="mb-8">
-            Desatar <br className="hidden md:block" /> do Ex
+            Desatar <br className="hidden md:block" /> del Ex
           </Typography>
           
           <p className="text-lg md:text-3xl text-zinc-400 mb-10 max-w-3xl mx-auto leading-tight font-light text-balance">
-            Você não recai porque ama demais. <br className="hidden md:block" />
-            <span className="text-white font-medium">Recai porque perde a lucidez quando o gatilho bate.</span>
+            No recaes porque ames demasiado. <br className="hidden md:block" />
+            <span className="text-white font-medium">Recaes porque pierdes la lucidez cuando el disparador se activa.</span>
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-20">
             <Button onClick={() => onCtaClick()} showArrow>
-              QUERO COMEÇAR AGORA
+              QUIERO EMPEZAR AHORA
             </Button>
           </div>
 

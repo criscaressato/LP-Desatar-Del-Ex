@@ -3,9 +3,9 @@ import { Typography } from "./Typography";
 import { VisualTestimonialCard } from "./VisualTestimonialCard";
 
 const testimonials = [
-  { content: "O SOS Emocional me salvou de mandar mensagem de madrugada. Eu estava no auge da carência e o protocolo me trouxe de volta pra realidade.", author: "Juliana M.", role: "Aluna Premium", image: "https://picsum.photos/seed/j1/100/100" },
-  { content: "Finalmente entendi que eu não amava ele, eu estava viciada na dopamina do stalking. O Desatar do Ex abriu meus olhos.", author: "Carla S.", role: "Aluna Premium", image: "https://picsum.photos/seed/j2/100/100" },
-  { content: "O Modo Desromantização é o que eu leio todo dia quando acordo. Me mantém firme no contato zero.", author: "Beatriz R.", role: "Aluna Premium", image: "https://picsum.photos/seed/j3/100/100" }
+  { content: "El SOS Emocional me salvó de mandar un mensaje de madrugada. Estaba en el punto máximo de la carencia y el protocolo me trajo de vuelta a la realidad.", author: "Juliana M.", role: "Alumna Premium", image: "https://picsum.photos/seed/j1/100/100" },
+  { content: "Finalmente entendí que no lo amaba, estaba adicta a la dopamina del stalking. Desatar del Ex me abrió los ojos.", author: "Carla S.", role: "Alumna Premium", image: "https://picsum.photos/seed/j2/100/100" },
+  { content: "El Modo Desromantización es lo que leo todos los días al despertar. Me mantiene firme en el contacto cero.", author: "Beatriz R.", role: "Alumna Premium", image: "https://picsum.photos/seed/j3/100/100" }
 ];
 
 export const Testimonials = () => {
@@ -13,7 +13,7 @@ export const Testimonials = () => {
     <Section className="bg-zinc-900/10">
       <div className="max-w-7xl mx-auto space-y-16">
         <div className="text-center space-y-4">
-          <Typography variant="h2">Quem já <span className="text-brand-red">desatou</span></Typography>
+          <Typography variant="h2">Quienes ya <span className="text-brand-red">desataron</span></Typography>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map((t, i) => (

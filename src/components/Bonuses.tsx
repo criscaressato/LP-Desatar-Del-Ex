@@ -7,19 +7,19 @@ const bonuses = [
   {
     icon: Smartphone,
     title: "App SOS Emocional",
-    desc: "Um protocolo de áudio e texto para você abrir no exato momento em que o dedo coçar para mandar mensagem.",
+    desc: "Un protocolo de audio y texto para que lo abras en el momento exacto en que sientas el impulso de mandar un mensaje.",
     img: "https://marianatavares.online/wp-content/uploads/2025/02/sos-emocional.png"
   },
   {
     icon: Moon,
-    title: "Pronto-Socorro da Madrugada",
-    desc: "O guia de contenção para as horas em que a solidão aperta e a lucidez desaparece.",
+    title: "Urgencias de Madrugada",
+    desc: "La guía de contención para las horas en que la soledad aprieta y la lucidez desaparece.",
     img: "https://marianatavares.online/wp-content/uploads/2025/02/pronto-socorro.png"
   },
   {
     icon: Zap,
-    title: "Modo Desromantização",
-    desc: "A biblioteca de 'verdades cruas' para você ler quando sua mente tentar te convencer que ele(a) era perfeito(a).",
+    title: "Modo Desromantización",
+    desc: "La biblioteca de 'verdades crudas' para que leas cuando tu mente intente convencerte de que él/ella era perfecto/a.",
     img: "https://marianatavares.online/wp-content/uploads/2026/03/Modo-Desromantizacao-ok.jpg"
   }
 ];
@@ -31,9 +31,9 @@ export const Bonuses = () => {
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-[10px] font-bold uppercase tracking-[0.2em] mb-4">
             <Gift className="w-3 h-3" />
-            Bônus Exclusivos (Apenas no Plano Premium)
+            Bonos Exclusivos (Solo en el Plan Premium)
           </div>
-          <Typography variant="h2">O seu arsenal <br /> <span className="text-brand-red">anti-recaída</span></Typography>
+          <Typography variant="h2">Tu arsenal <br /> <span className="text-brand-red">anti-recaída</span></Typography>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">

@@ -40,19 +40,19 @@ export const UpsellPopup = ({ isOpen, onClose, onUpgrade }: UpsellPopupProps) =>
 
               <div className="space-y-1">
                 <h3 className="text-3xl font-black text-white uppercase tracking-tighter italic">
-                  É sério?
+                  ¿En serio?
                 </h3>
                 <p className="text-zinc-100 text-sm font-bold leading-tight max-w-[280px] mx-auto">
-                  Por apenas R$30 a mais, você leva o Plano Premium com o arsenal indispensável que te segura na recaída.
+                  Por solo R$30 más, te llevas el Plan Premium con el arsenal indispensable que te sostiene en la recaída.
                 </p>
               </div>
 
               <div className="space-y-3 w-full">
                 <p className="text-[#00FF00] text-[11px] font-bold uppercase tracking-wider">
-                  App SOS Emocional, Pronto-Socorro da Madrugada e Modo Desromantização.
+                  App SOS Emocional, Urgencias de Madrugada y Modo Desromantización.
                 </p>
                 <p className="text-zinc-500 text-[10px] font-medium uppercase tracking-widest italic">
-                  esse plano completo não é vendido separadamente em nenhum outro lugar
+                  este plan completo no se vende por separado en ningún otro lugar
                 </p>
               </div>
 
@@ -61,13 +61,13 @@ export const UpsellPopup = ({ isOpen, onClose, onUpgrade }: UpsellPopupProps) =>
                   onClick={() => onUpgrade?.()}
                   className="w-full bg-[#00FF00] hover:bg-[#00DD00] text-black font-black py-4 rounded-xl transition-all shadow-[0_0_20px_rgba(0,255,0,0.4)] hover:scale-[1.02] active:scale-[0.98] text-sm uppercase tracking-tighter flex items-center justify-center"
                 >
-                  Quero o Plano Premium Agora
+                  Quiero el Plan Premium Ahora
                 </button>
                 <a
                   href="https://mariana-portiolli.mycartpanda.com/checkout/208432350"
                   className="text-zinc-600 hover:text-zinc-400 text-[9px] font-bold uppercase tracking-[0.2em] transition-colors"
                 >
-                  quero seguir só com o essencial, sem os bônus
+                  quiero seguir solo con el esencial, sin los bonos
                 </a>
               </div>
             </div>
